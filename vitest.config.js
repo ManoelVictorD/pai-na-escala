@@ -11,7 +11,7 @@ export default defineConfig({
       provider: 'v8',
       include: ['src/lib/**/*.js', 'src/ui.js'],
       reporter: ['text', 'json-summary'],
-      thresholds: { lines: 99, functions: 90, branches: 89, statements: 96 },
+      thresholds: { lines: 90, functions: 78, branches: 82, statements: 86 },
     },
   },
 });

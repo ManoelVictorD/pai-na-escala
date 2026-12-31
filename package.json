@@ -1,7 +1,7 @@
 {
   "description": "Planejamento local do afastamento paterno a partir de 01/01/2027: 10 dias de licenca, aviso de 30 dias, estabilidade, ferias emendadas e codigos novos do eSocial, com janela calculada, alertas e exportacao para a folha. Demo do SaaS, dados ficticios.",
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",

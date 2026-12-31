@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pai Na Escala - licenca-paternidade de 10 dias em 2027 sem furar a escala</title>
+<meta name="description" content="Planejamento local do afastamento paterno a partir de 01/01/2027: 10 dias de licenca, aviso de 30 dias, estabilidade, ferias emendadas e codigos novos do eSocial, com janela calculada, alertas e exportacao para a folha. Demo do SaaS, dados ficticios.">
+<meta name="theme-color" content="#eef3ee">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="./elevacao-a11y.css">
+<meta property="og:title" content="Pai Na Escala">
+<meta property="og:description" content="Planejamento local do afastamento paterno a partir de 01/01/2027: 10 dias de licenca, aviso de 30 dias, estabilidade, ferias emendadas e codigos novos do eSocial, com janela calculada, alertas e exportacao para a folha. Demo do SaaS, dados ficticios.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pai Na Escala", "url": "https://manoelvictord.github.io/pai-na-escala/", "description": "Planejamento local do afastamento paterno a partir de 01/01/2027: 10 dias de licenca, aviso de 30 dias, estabilidade, ferias emendadas e codigos novos do eSocial, com janela calculada, alertas e exportacao para a folha. Demo do SaaS, dados ficticios.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body class="layout-faixa">
+<a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+<header class="topo">
+  <div class="topo-grade">
+    <div class="assinatura" role="img" aria-label="Escala de turnos em quadro com dez dias marcados para o pai">
+      <p class="assinatura-nome" aria-hidden="true">Pai Na Escala</p>
+      <ul class="fatos" aria-hidden="true">
+        <li><strong>10 dias</strong><span>licenca em 2027 pela Lei 15.371/2026</span></li>
+        <li><strong>30 dias</strong><span>aviso previo ao empregador</span></li>
+        <li><strong>46 a 52</strong><span>codigos novos no eSocial</span></li>
+      </ul>
+    </div>
+    <div class="topo-texto">
+      <p class="kicker">Nuvem e SaaS - licenca-paternidade muda em 01/01/2027</p>
+      <h1>De 5 para 10 dias.<span>A escala precisa saber antes.</span></h1>
+      <p class="sub">A partir de <strong>01/01/2027</strong> sao <strong>10 dias</strong> de licenca, aviso de <strong>30 dias</strong>, estabilidade e codigos novos no eSocial. Calcule a janela do caso e as tarefas do RH sem planilha furada.</p>
+      <nav class="nav" aria-label="Navegacao principal">
+        <a href="#conferir">Conferir agora</a>
+        <a href="#salvos">Salvos neste aparelho</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo" class="coluna">
+  <section id="conferir" class="painel" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao">Planeje o afastamento</h2>
+    <form id="form-conferencia" novalidate>
+      <ol class="trilha">
+      <li class="passo-form"><label class="campo-texto" for="campo-dataProvavel">
+        <span><span class="passo-num">1</span> Data provavel do nascimento ou da adocao</span>
+        <input id="campo-dataProvavel" data-campo="dataProvavel" type="date" placeholder="">
+      </label></li>
+      <li class="passo-form"><label class="campo-texto" for="campo-dataAviso">
+        <span><span class="passo-num">2</span> Data em que o empregado avisou a empresa</span>
+        <input id="campo-dataAviso" data-campo="dataAviso" type="date" placeholder="">
+      </label></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">3</span> A empresa participa do Programa Empresa Cidada?</legend>
+          <label class="opcao"><input type="radio" name="empresaCidada" data-campo="empresaCidada" value="sim"> Sim, participa</label>
+          <label class="opcao"><input type="radio" name="empresaCidada" data-campo="empresaCidada" value="nao"> Nao participa</label>
+          <label class="opcao"><input type="radio" name="empresaCidada" data-campo="empresaCidada" value="nao-sei"> Nao sei</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">4</span> Vai emendar ferias a licenca?</legend>
+          <label class="opcao"><input type="radio" name="ferias" data-campo="ferias" value="sim"> Sim, emendar ferias</label>
+          <label class="opcao"><input type="radio" name="ferias" data-campo="ferias" value="nao"> Nao emendar</label>
+          <label class="opcao"><input type="radio" name="ferias" data-campo="ferias" value="nao-sei"> Ainda nao decidido</label>
+      </fieldset></li>
+      <li class="passo-form"><fieldset class="campo-opcoes">
+        <legend><span class="passo-num">5</span> Qual e o caso?</legend>
+          <label class="opcao"><input type="radio" name="caso" data-campo="caso" value="nascimento"> Nascimento</label>
+          <label class="opcao"><input type="radio" name="caso" data-campo="caso" value="adocao"> Adocao ou guarda</label>
+          <label class="opcao"><input type="radio" name="caso" data-campo="caso" value="natimorto"> Natimorto ou obito</label>
+      </fieldset></li>
+      </ol>
+      <div class="acoes">
+        <button class="botao-principal" type="submit">Calcular janela e tarefas</button>
+        <button class="botao-secundario" type="button" id="botao-exemplo">Ver exemplo preenchido</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+  <section id="salvos" class="painel" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao">Salvos neste aparelho</h2>
+    <p class="nota">Nada sai do aparelho. Exporte para guardar ou levar para outro navegador.</p>
+    <div id="lista-salvos"></div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+    <div class="acoes">
+      <button class="botao-secundario" type="button" id="exportar">Exportar JSON</button>
+      <label class="botao-secundario arquivo">Importar JSON<input id="importar" type="file" accept="application/json"></label>
+    </div>
+  </section>
+  <section id="fontes" class="painel" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao">Fontes, datas e limites</h2>
+    <ul class="fontes">
+        <li>Lei 15.371/2026, vigencia a partir de 01/01/2027: licenca-paternidade de 10 dias em 2027, aviso ao empregador com 30 dias de antecedencia e estabilidade ate um mes depois do fim da licenca (conferido em 2026-12-23).</li>
+        <li>Decreto 13.213/2026 e Portaria MTE 2.246, ambos de 23/12/2026: codigos novos 46 a 52 no eSocial para os casos de licenca-paternidade (conferido em 2026-12-23).</li>
+        <li>Ferias emendadas a licenca-paternidade com aviso previo, conforme a regra nova vigente a partir de 01/01/2027 divulgada em dezembro de 2026 (conferido em 2026-12-23).</li>
+    </ul>
+    <p class="nota">Ferramenta de planejamento com dados ficticios na demo. Confira a norma vigente e o manual do eSocial antes de lancar evento real; nao substitui orientacao trabalhista.</p>
+  </section>
+</main>
+<footer class="rodape"><p>Pai Na Escala - ferramenta educativa, gratuita e local. Sem cadastro, sem senha, sem coleta.</p></footer>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

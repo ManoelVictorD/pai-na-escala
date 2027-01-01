@@ -4,7 +4,7 @@
   --suave: #5c6f63; --destaque: #205c40; --acento: #d97706;
   --ok: #205c40; --alerta: #9a6a00; --grave: #b3261e;
   --raio: 0.6rem; --fonte-titulo: Verdana, Geneva, sans-serif; --fonte-texto: 'Trebuchet MS', Verdana, sans-serif;
-  --espaco: clamp(1rem, 3vw, 2rem); --largura: 72rem;
+  --espaco: clamp(1rem, 3vw, 2rem); --largura: 72rem; --borda-sinal: 6px;
 }
 * { box-sizing: border-box; }
 body { margin: 0; overflow-x: clip; background: var(--fundo); color: var(--tinta); font-family: var(--fonte-texto); line-height: 1.55; }
@@ -87,10 +87,10 @@ legend, .campo-texto > span { font-weight: 800; font-size: 1.08rem; margin-botto
   input, select, textarea { background: Field; color: FieldText; border: 1px solid ButtonText; }
   :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
   .metrica, .salvo, .texto-pronto { background: Canvas; color: CanvasText; border: 1px solid CanvasText; box-shadow: none; }
-  .sinal { border-left: 6px solid CanvasText; }
-  .sinal-grave, .sinal-impeditivo { border-left: 6px solid Highlight; font-weight: 700; }
+  .sinal { border-left: var(--borda-sinal) solid CanvasText; }
+  .sinal-grave, .sinal-impeditivo { border-left: var(--borda-sinal) solid Highlight; }
   .sinal-atencao { border-left-style: dashed; }
   .estado { border: 2px dashed CanvasText; }
-  .estado-erro { border: 2px solid Highlight; font-weight: 700; }
+  .estado-erro { border: 2px solid Highlight; }
   ::selection { background: Highlight; color: HighlightText; }
 }
